@@ -1,6 +1,20 @@
 # Licence and redistribution decisions
 
-**Publication hold.** The checked repository tree and the evidence ZIP contain no study licence file or explicit project-wide licence grant. Source visibility, provenance hashes and successful replay do not establish permission to relicense the package. The inspected records do not establish third-party clearance or ownership of every contribution. The author must decide the following before publishing the draft.
+## Author decision — 12 December 2026
+
+Uchenna Bright Ugwumadu approved MIT for his original study code and CC BY 4.0 for his authored research documentation and data. This approval applies to material he owns; it does not relicense third-party components or establish exclusive copyright in model-generated content.
+
+Implementation remains pending: add the licence texts and an explicit scope map to the repository and sharing package, preserve historical evidence bytes, and regenerate package inventories and checksums. The approval recorded here concerns licence choices; the release remains a draft.
+
+## Provider terms checked
+
+OpenAI's published Services Agreement, effective 1 January 2026, section 4.1 assigns OpenAI's rights, if any, in Output to the customer to the extent permitted by law. Section 4.4 notes that outputs may not be unique. This supports sharing generated outputs under the standard agreement; it does not establish the collection account's particular contractual arrangements, third-party rights, or blanket ownership of provider metadata.
+
+Source: https://openai.com/policies/services-agreement/ (checked 12 December 2026).
+
+## Earlier inventory review
+
+The following inventory records the checks and unresolved scope questions made before the author's licence selection. References below to selecting code/text/data licences are superseded by the decision above.
 
 | Material | Where to review | Existing evidence and decision |
 |---|---|---|
