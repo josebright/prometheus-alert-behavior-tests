@@ -2,9 +2,9 @@
 
 ## Reproduce the paper
 
-The proposed evidence package pairs 17 unchanged saved responses with their frozen prompts, request settings, tests and historical scores. The study assigned 18 slots across six tasks. R03-G02 was interrupted and remains unevaluated. The historical pilot observed zero additional behavioural or identity rejections among the 17 syntax-valid outputs.
+The published evidence package pairs 17 unchanged saved responses with their frozen prompts, request settings, tests and historical scores. The study assigned 18 slots across six tasks. R03-G02 was interrupted and remains unevaluated. The historical pilot observed zero additional behavioural or identity rejections among the 17 syntax-valid outputs.
 
-This repository is the source-only checkout. It includes the scorer, replay scripts and public verification records. Replaying the 17 saved responses also requires the complete evidence archive, held for author review as an unpublished release asset. The closed collection needs no further requests.
+Use the release asset `alert-study.zip` to replay the saved responses. It includes the candidate bytes, prompts and historical scores. GitHub’s **Source code (zip)** and **Source code (tar.gz)** contain the tagged repository checkout and omit the complete evidence package. [Public release](https://github.com/josebright/prometheus-alert-behavior-tests/releases/tag/camera-ready-v1.0.0) · [Download alert-study.zip](https://github.com/josebright/prometheus-alert-behavior-tests/releases/download/camera-ready-v1.0.0/alert-study.zip) · [Download checksum](https://github.com/josebright/prometheus-alert-behavior-tests/releases/download/camera-ready-v1.0.0/alert-study.zip.sha256)
 
 [Replay instructions](REPRODUCING.md) · [Clean-checkout validation](release-review/VALIDATION_REPORT.md) · [Archive inventory](release-review/FILE_INVENTORY.tsv) · [Licence scope and attribution](LICENSE_SCOPE.md) · [Licence decisions](release-review/LICENSING_DECISIONS.md)
 

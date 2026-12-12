@@ -1,12 +1,16 @@
 # Reproducing the Prometheus alert-rule pilot
 
-The source-only Git checkout provides the replay programs. To run them on the saved cohort, use the complete review archive `alert-study.zip` in a new directory. The proposed archive is unpublished pending author review. It is a standalone snapshot for review. All original timestamps and slot identifiers refer to the November 2026 study. New scorer records get fresh run directories.
+The commands below use the **camera-ready-v1.0.0** release asset `alert-study.zip`, which contains the saved responses, frozen inputs, replay scripts and historical scores. GitHub’s automatically generated source archives contain the repository checkout only. Run the commands in a new directory. [Public release](https://github.com/josebright/prometheus-alert-behavior-tests/releases/tag/camera-ready-v1.0.0) · [Download alert-study.zip](https://github.com/josebright/prometheus-alert-behavior-tests/releases/download/camera-ready-v1.0.0/alert-study.zip) · [Download checksum](https://github.com/josebright/prometheus-alert-behavior-tests/releases/download/camera-ready-v1.0.0/alert-study.zip.sha256)
 
 ## Setup
 
 The supported setup is Apple Silicon with Python 3.14.6 and Docker Desktop 4.95.0 (client and engine 29.8.2), running Linux ARM64 containers. Allow Docker to mount the checkout. The scorer verifies promtool 3.15.1, the image digest/platform, both Python dependency versions and the hashes inside the container. The image and wheels are external dependencies. Fetch them during setup. Scoring uses network-disabled containers and needs no provider account or API key.
 
 ```sh
+asset_base=https://github.com/josebright/prometheus-alert-behavior-tests/releases/download/camera-ready-v1.0.0
+curl -fL --output alert-study.zip "$asset_base/alert-study.zip"
+curl -fL --output alert-study.zip.sha256 "$asset_base/alert-study.zip.sha256"
+shasum -a 256 -c alert-study.zip.sha256
 unzip alert-study.zip -d alert-study
 cd alert-study
 shasum -a 256 -c SHA256SUMS
