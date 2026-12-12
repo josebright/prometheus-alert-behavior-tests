@@ -1,0 +1,20 @@
+Table 1
+Task  Traces  Checks  Passed/saved
+R01      7     37   3/3
+R02      6     37   3/3
+R03      8     42   2/2
+R04      9     47   3/3
+R05      8     42   3/3
+R06      9     73   3/3
+Table 2
+Task  Designated mutations rejected
+R01 2
+R02 2
+R03 3
+R04 3
+R05 2
+R06 3
+Controls matching expectations: 42
+Identity-only mutation rejections: mutation_R05_no_environment_label
+Additional rejections after syntax: 0/17
+Passes by dimension: {"behavioral": 17, "metadata": 17, "required_identity": 17, "response_format": 17, "structural_contract": 17, "syntax": 17}

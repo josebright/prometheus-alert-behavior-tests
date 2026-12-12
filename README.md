@@ -2,9 +2,11 @@
 
 ## Reproduce the paper
 
-The local release candidate pairs 17 unchanged saved responses with their frozen prompts, request settings, tests and historical scores. The study assigned 18 slots across six tasks. R03-G02 was interrupted and remains unevaluated. The historical pilot observed zero additional behavioural or identity rejections among the 17 syntax-valid outputs.
+The proposed evidence package pairs 17 unchanged saved responses with their frozen prompts, request settings, tests and historical scores. The study assigned 18 slots across six tasks. R03-G02 was interrupted and remains unevaluated. The historical pilot observed zero additional behavioural or identity rejections among the 17 syntax-valid outputs.
 
-Start with [REPRODUCING.md](REPRODUCING.md) for the API-free replay and paper tables. The review ZIP includes the evidence directories used by those commands. The source checkout alone contains the validation infrastructure. The original collection is closed.
+This repository is the source-only checkout. It includes the scorer, replay scripts and public verification records. Replaying the 17 saved responses also requires the complete evidence archive, held for author review as an unpublished release asset. The closed collection needs no further requests.
+
+[Replay instructions](REPRODUCING.md) · [Clean-checkout validation](release-review/VALIDATION_REPORT.md) · [Archive inventory](release-review/FILE_INVENTORY.tsv) · [Licence decisions](release-review/LICENSING_DECISIONS.md)
 
 ## Stage 1 fixture validation
 

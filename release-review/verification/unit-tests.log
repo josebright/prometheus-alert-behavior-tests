@@ -1,0 +1,20 @@
+test_absent_rule_and_metric (test_stage3a.ScorerTests.test_absent_rule_and_metric) ... ok
+test_alternative_expression_and_named_selector (test_stage3a.ScorerTests.test_alternative_expression_and_named_selector) ... ok
+test_annotation_not_detection (test_stage3a.ScorerTests.test_annotation_not_detection) ... ok
+test_duplicate_nested_yaml_and_json (test_stage3a.ScorerTests.test_duplicate_nested_yaml_and_json) ... ok
+test_evaluation_error_never_implies_pass (test_stage3a.ScorerTests.test_evaluation_error_never_implies_pass) ... ok
+test_extra_rule_not_hidden (test_stage3a.ScorerTests.test_extra_rule_not_hidden) ... ok
+test_fail_closed (test_stage3a.ScorerTests.test_fail_closed) ... ok
+test_go_escapes (test_stage3a.ScorerTests.test_go_escapes) ... ok
+test_inconsistent_failure_never_passes (test_stage3a.ScorerTests.test_inconsistent_failure_never_passes) ... ok
+test_missing_service_identity_is_ambiguous (test_stage3a.ScorerTests.test_missing_service_identity_is_ambiguous) ... ok
+test_prohibited_constructs (test_stage3a.ScorerTests.test_prohibited_constructs) ... ok
+test_quoted_diagnostic (test_stage3a.ScorerTests.test_quoted_diagnostic) ... ok
+test_safe_tag_and_fences (test_stage3a.ScorerTests.test_safe_tag_and_fences) ... ok
+test_unbounded_metric_selector_needs_review (test_stage3a.ScorerTests.test_unbounded_metric_selector_needs_review) ... ok
+test_yaml_and_json (test_stage3a.ScorerTests.test_yaml_and_json) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.003s
+
+OK

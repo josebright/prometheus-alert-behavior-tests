@@ -1,0 +1,1012 @@
+{
+  "control_run": "20261212T130324.623439Z",
+  "output_run": "20261212T130313.932210Z",
+  "controls_exit": 2,
+  "replay_exit": 2,
+  "controls_unit_tests_pass": true,
+  "records": {
+    "wrong_interval": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "fail",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "rate": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "fail",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "wrong_metric": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "fail",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "mutation_R03_average": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "R04_reference": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "extra_rule": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "fail",
+        "metadata": "not_evaluated",
+        "required_identity": "fail",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "constant_expression": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "fail",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "empty": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "fail",
+        "syntax": "not_evaluated",
+        "structural_contract": "not_evaluated",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "mutation_R03_instance_handoff_reset": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "mutation_R02_threshold_500": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "mutation_R03_retained_instance": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "R02_reference": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "R05_reference": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "mutation_R05_no_filter": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "mutation_R01_inclusive": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "evaluation_error": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "annotation": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "fail",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "R03_reference": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "mutation_R04_volume_strict": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "interval_60s": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "mutation_R01_no_for": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "mutation_R06_retention_1m": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "mutation_R06_no_initial_wait": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "malformed": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "fail",
+        "syntax": "not_evaluated",
+        "structural_contract": "not_evaluated",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "fenced": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "fail",
+        "syntax": "not_evaluated",
+        "structural_contract": "not_evaluated",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "offset": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "fail",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "duplicate_json": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "fail",
+        "syntax": "not_evaluated",
+        "structural_contract": "not_evaluated",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "missing_service": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "R06_reference": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "duplicate_yaml": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "fail",
+        "syntax": "not_evaluated",
+        "structural_contract": "not_evaluated",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "wrong_name": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "fail",
+        "metadata": "not_evaluated",
+        "required_identity": "fail",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "equivalent": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "mutation_R04_cross_service": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "unsafe_tag": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "fail",
+        "syntax": "not_evaluated",
+        "structural_contract": "not_evaluated",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "mutation_R04_or": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "mutation_R06_no_retention": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "extra_label": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "fail",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "mutation_R02_wait_2m": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "annotation_braces_quotes": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "fail",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "no_rules": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "fail",
+        "metadata": "not_evaluated",
+        "required_identity": "fail",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "mutation_R05_no_environment_label": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "R01_reference": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "R02-G02": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "R01-G03": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "R01-G02": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "R02-G03": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "R03-G03": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "R04-G02": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "R06-G03": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "R05-G02": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "R04-G03": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "R05-G03": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "R06-G02": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "R03-G01": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "R02-G01": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "R01-G01": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "R05-G01": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "R04-G01": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    },
+    "R06-G01": {
+      "exit_code": 2,
+      "errors": [
+        {
+          "kind": "infrastructure_failure",
+          "details": "docker-version: command failed; see raw evidence"
+        }
+      ],
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "not_evaluated",
+        "structural_contract": "pass",
+        "metadata": "not_evaluated",
+        "required_identity": "not_evaluated",
+        "behavioral": "not_evaluated"
+      }
+    }
+  }
+}

@@ -1,0 +1,638 @@
+{
+  "evidence_package": {
+    "file": "alert-study.zip",
+    "sha256": "2f33abc85b911836908709dc9baf90caaf2fb4c6d85c0653e926108bd906e70f",
+    "bytes": 808336,
+    "before_replay_checked": 692,
+    "after_replay_checked": 693
+  },
+  "comparison_commit": "dc33f6338396d27fb7805ca0e4b900139061bee3",
+  "prior_incomplete_rehearsal": {
+    "control_run": "20261212T130324.623439Z",
+    "output_run": "20261212T130313.932210Z",
+    "controls_exit": 2,
+    "replay_exit": 2,
+    "controls_unit_tests_pass": true
+  },
+  "verification_logs": "verification/arm64-replay.zip",
+  "controls_run": "20261212T132331.821504Z",
+  "candidate_run": "20261212T132432.269884Z",
+  "exit_codes": {
+    "controls": 0,
+    "saved_replay": 0,
+    "fresh_tables": 0
+  },
+  "environment": {
+    "image_digest": "prom/prometheus@sha256:fa3302279710be2f21a8301ec17a8b4f2301fd829bd113839b3b6b02b6f191a2",
+    "image_id": "sha256:345c03f8738a25e86baee35b1ee84cf1007036cbe75f51a2fa8965dd91374b9a",
+    "image_platform": "linux/arm64",
+    "promtool_version": "promtool, version 3.15.1 (branch: HEAD, revision: bae3eced0a5369e050e83ea73bc381d7c4b1a719)\n  build user:       root@03bc6b0f3ef7\n  build date:       20261021-13:34:13\n  go version:       go1.27.3\n  platform:         linux/arm64\n  tags:             netgo,builtinassets\n",
+    "dependencies": {
+      "PyYAML": "6.0.3",
+      "promql-parser": "0.11.0"
+    },
+    "python_version": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "host_machine": "arm64"
+  },
+  "docker": "29.8.2",
+  "references": {
+    "R01": {
+      "traces": 7,
+      "checkpoints": 37
+    },
+    "R02": {
+      "traces": 6,
+      "checkpoints": 37
+    },
+    "R03": {
+      "traces": 8,
+      "checkpoints": 42
+    },
+    "R04": {
+      "traces": 9,
+      "checkpoints": 47
+    },
+    "R05": {
+      "traces": 8,
+      "checkpoints": 42
+    },
+    "R06": {
+      "traces": 9,
+      "checkpoints": 73
+    }
+  },
+  "designated_mutations": {
+    "mutation_R01_inclusive": {
+      "syntax": "pass",
+      "behaviour": "fail",
+      "identity": "pass"
+    },
+    "mutation_R01_no_for": {
+      "syntax": "pass",
+      "behaviour": "fail",
+      "identity": "pass"
+    },
+    "mutation_R02_threshold_500": {
+      "syntax": "pass",
+      "behaviour": "fail",
+      "identity": "pass"
+    },
+    "mutation_R02_wait_2m": {
+      "syntax": "pass",
+      "behaviour": "fail",
+      "identity": "pass"
+    },
+    "mutation_R03_average": {
+      "syntax": "pass",
+      "behaviour": "fail",
+      "identity": "pass"
+    },
+    "mutation_R03_instance_handoff_reset": {
+      "syntax": "pass",
+      "behaviour": "fail",
+      "identity": "fail"
+    },
+    "mutation_R03_retained_instance": {
+      "syntax": "pass",
+      "behaviour": "fail",
+      "identity": "fail"
+    },
+    "mutation_R04_cross_service": {
+      "syntax": "pass",
+      "behaviour": "fail",
+      "identity": "pass"
+    },
+    "mutation_R04_or": {
+      "syntax": "pass",
+      "behaviour": "fail",
+      "identity": "pass"
+    },
+    "mutation_R04_volume_strict": {
+      "syntax": "pass",
+      "behaviour": "fail",
+      "identity": "pass"
+    },
+    "mutation_R05_no_environment_label": {
+      "syntax": "pass",
+      "behaviour": "pass",
+      "identity": "fail"
+    },
+    "mutation_R05_no_filter": {
+      "syntax": "pass",
+      "behaviour": "fail",
+      "identity": "fail"
+    },
+    "mutation_R06_no_initial_wait": {
+      "syntax": "pass",
+      "behaviour": "fail",
+      "identity": "pass"
+    },
+    "mutation_R06_no_retention": {
+      "syntax": "pass",
+      "behaviour": "fail",
+      "identity": "pass"
+    },
+    "mutation_R06_retention_1m": {
+      "syntax": "pass",
+      "behaviour": "fail",
+      "identity": "pass"
+    }
+  },
+  "controls": {
+    "R01_reference": {
+      "exit_code": 0,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/R01_reference/20261212T132332.055845Z/summary.json"
+    },
+    "R02_reference": {
+      "exit_code": 0,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/R02_reference/20261212T132332.055438Z/summary.json"
+    },
+    "R03_reference": {
+      "exit_code": 0,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/R03_reference/20261212T132332.055974Z/summary.json"
+    },
+    "R04_reference": {
+      "exit_code": 0,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/R04_reference/20261212T132334.010133Z/summary.json"
+    },
+    "R05_reference": {
+      "exit_code": 0,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/R05_reference/20261212T132334.016978Z/summary.json"
+    },
+    "R06_reference": {
+      "exit_code": 0,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/R06_reference/20261212T132334.026107Z/summary.json"
+    },
+    "annotation": {
+      "exit_code": 1,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/annotation/20261212T132347.129166Z/summary.json"
+    },
+    "annotation_braces_quotes": {
+      "exit_code": 1,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/annotation_braces_quotes/20261212T132348.312358Z/summary.json"
+    },
+    "constant_expression": {
+      "exit_code": 1,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/constant_expression/20261212T132427.704678Z/summary.json"
+    },
+    "duplicate_json": {
+      "exit_code": 1,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/duplicate_json/20261212T132340.224876Z/summary.json"
+    },
+    "duplicate_yaml": {
+      "exit_code": 1,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/duplicate_yaml/20261212T132339.556582Z/summary.json"
+    },
+    "empty": {
+      "exit_code": 1,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/empty/20261212T132343.613100Z/summary.json"
+    },
+    "equivalent": {
+      "exit_code": 0,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/equivalent/20261212T132336.403205Z/summary.json"
+    },
+    "evaluation_error": {
+      "exit_code": 1,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/evaluation_error/20261212T132359.181408Z/summary.json"
+    },
+    "extra_label": {
+      "exit_code": 1,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/extra_label/20261212T132351.749799Z/summary.json"
+    },
+    "extra_rule": {
+      "exit_code": 1,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/extra_rule/20261212T132346.230943Z/summary.json"
+    },
+    "fenced": {
+      "exit_code": 1,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/fenced/20261212T132340.534095Z/summary.json"
+    },
+    "interval_60s": {
+      "exit_code": 0,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/interval_60s/20261212T132336.436667Z/summary.json"
+    },
+    "malformed": {
+      "exit_code": 1,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/malformed/20261212T132336.462135Z/summary.json"
+    },
+    "missing_service": {
+      "exit_code": 1,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/missing_service/20261212T132350.855209Z/summary.json"
+    },
+    "mutation_R01_inclusive": {
+      "exit_code": 1,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/mutation_R01_inclusive/20261212T132401.241563Z/summary.json"
+    },
+    "mutation_R01_no_for": {
+      "exit_code": 1,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/mutation_R01_no_for/20261212T132400.393996Z/summary.json"
+    },
+    "mutation_R02_threshold_500": {
+      "exit_code": 1,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/mutation_R02_threshold_500/20261212T132403.827991Z/summary.json"
+    },
+    "mutation_R02_wait_2m": {
+      "exit_code": 1,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/mutation_R02_wait_2m/20261212T132405.290533Z/summary.json"
+    },
+    "mutation_R03_average": {
+      "exit_code": 1,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/mutation_R03_average/20261212T132406.223682Z/summary.json"
+    },
+    "mutation_R03_instance_handoff_reset": {
+      "exit_code": 1,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/mutation_R03_instance_handoff_reset/20261212T132409.557645Z/summary.json"
+    },
+    "mutation_R03_retained_instance": {
+      "exit_code": 1,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/mutation_R03_retained_instance/20261212T132408.485574Z/summary.json"
+    },
+    "mutation_R04_cross_service": {
+      "exit_code": 1,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/mutation_R04_cross_service/20261212T132414.080086Z/summary.json"
+    },
+    "mutation_R04_or": {
+      "exit_code": 1,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/mutation_R04_or/20261212T132410.603570Z/summary.json"
+    },
+    "mutation_R04_volume_strict": {
+      "exit_code": 1,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/mutation_R04_volume_strict/20261212T132412.800635Z/summary.json"
+    },
+    "mutation_R05_no_environment_label": {
+      "exit_code": 1,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/mutation_R05_no_environment_label/20261212T132418.302920Z/summary.json"
+    },
+    "mutation_R05_no_filter": {
+      "exit_code": 1,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/mutation_R05_no_filter/20261212T132415.288197Z/summary.json"
+    },
+    "mutation_R06_no_initial_wait": {
+      "exit_code": 1,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/mutation_R06_no_initial_wait/20261212T132424.542455Z/summary.json"
+    },
+    "mutation_R06_no_retention": {
+      "exit_code": 1,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/mutation_R06_no_retention/20261212T132420.852834Z/summary.json"
+    },
+    "mutation_R06_retention_1m": {
+      "exit_code": 1,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/mutation_R06_retention_1m/20261212T132421.829155Z/summary.json"
+    },
+    "no_rules": {
+      "exit_code": 1,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/no_rules/20261212T132426.432836Z/summary.json"
+    },
+    "offset": {
+      "exit_code": 1,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/offset/20261212T132356.940579Z/summary.json"
+    },
+    "rate": {
+      "exit_code": 1,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/rate/20261212T132356.078815Z/summary.json"
+    },
+    "unsafe_tag": {
+      "exit_code": 1,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/unsafe_tag/20261212T132342.794556Z/summary.json"
+    },
+    "wrong_interval": {
+      "exit_code": 1,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/wrong_interval/20261212T132352.657319Z/summary.json"
+    },
+    "wrong_metric": {
+      "exit_code": 1,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/wrong_metric/20261212T132354.842141Z/summary.json"
+    },
+    "wrong_name": {
+      "exit_code": 1,
+      "matched": true,
+      "record": "results/stage3a/20261212T132331.821504Z/candidates/wrong_name/20261212T132343.714288Z/summary.json"
+    }
+  },
+  "slots": {
+    "R01-G01": {
+      "task": "R01",
+      "status": "pass",
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "pass",
+        "structural_contract": "pass",
+        "metadata": "pass",
+        "required_identity": "pass",
+        "behavioral": "pass"
+      },
+      "candidate_sha256": "0df336805bcf47a7ee4b316800590ce4525eb8ebab1a168f1ecb75a067946fd8",
+      "historical_score": "history/slots/R01-G01/score/summary.json",
+      "verification_score": "verification/candidates/20261212T132432.269884Z/R01-G01/20261212T132432.271691Z/summary.json"
+    },
+    "R02-G01": {
+      "task": "R02",
+      "status": "pass",
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "pass",
+        "structural_contract": "pass",
+        "metadata": "pass",
+        "required_identity": "pass",
+        "behavioral": "pass"
+      },
+      "candidate_sha256": "d2adf691d4dd7c111b66e3c8bef51b0112ea1503a46d02eab546cc0e72848c8b",
+      "historical_score": "history/slots/R02-G01/score/summary.json",
+      "verification_score": "verification/candidates/20261212T132432.269884Z/R02-G01/20261212T132434.419874Z/summary.json"
+    },
+    "R03-G01": {
+      "task": "R03",
+      "status": "pass",
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "pass",
+        "structural_contract": "pass",
+        "metadata": "pass",
+        "required_identity": "pass",
+        "behavioral": "pass"
+      },
+      "candidate_sha256": "ffe00dbe7209902a42e5f90e9e99d5f5818dc77fe66f2b2d69156b6403a7b6f0",
+      "historical_score": "history/slots/R03-G01/score/summary.json",
+      "verification_score": "verification/candidates/20261212T132432.269884Z/R03-G01/20261212T132436.808864Z/summary.json"
+    },
+    "R04-G01": {
+      "task": "R04",
+      "status": "pass",
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "pass",
+        "structural_contract": "pass",
+        "metadata": "pass",
+        "required_identity": "pass",
+        "behavioral": "pass"
+      },
+      "candidate_sha256": "cb65b315be19ae5d782d9c6c580d9784596b34f2032e728c742d194ba7c5568f",
+      "historical_score": "history/slots/R04-G01/score/summary.json",
+      "verification_score": "verification/candidates/20261212T132432.269884Z/R04-G01/20261212T132439.040067Z/summary.json"
+    },
+    "R05-G01": {
+      "task": "R05",
+      "status": "pass",
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "pass",
+        "structural_contract": "pass",
+        "metadata": "pass",
+        "required_identity": "pass",
+        "behavioral": "pass"
+      },
+      "candidate_sha256": "edb2e2ae414a1b225fb32f4d6ad73ebf7800e6c750c8755412afd7fb392c8bad",
+      "historical_score": "history/slots/R05-G01/score/summary.json",
+      "verification_score": "verification/candidates/20261212T132432.269884Z/R05-G01/20261212T132441.463875Z/summary.json"
+    },
+    "R06-G01": {
+      "task": "R06",
+      "status": "pass",
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "pass",
+        "structural_contract": "pass",
+        "metadata": "pass",
+        "required_identity": "pass",
+        "behavioral": "pass"
+      },
+      "candidate_sha256": "12b09b73769ae6dfb5ef83730f689d1028a8f20e7bc743a15ac456da44a197a9",
+      "historical_score": "history/slots/R06-G01/score/summary.json",
+      "verification_score": "verification/candidates/20261212T132432.269884Z/R06-G01/20261212T132443.830264Z/summary.json"
+    },
+    "R01-G02": {
+      "task": "R01",
+      "status": "pass",
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "pass",
+        "structural_contract": "pass",
+        "metadata": "pass",
+        "required_identity": "pass",
+        "behavioral": "pass"
+      },
+      "candidate_sha256": "6f565622674afc459ff6d2ff94f4a2d686437db21ec3d890c908c29b6b958f7d",
+      "historical_score": "history/slots/R01-G02/score/summary.json",
+      "verification_score": "verification/candidates/20261212T132432.269884Z/R01-G02/20261212T132446.360108Z/summary.json"
+    },
+    "R02-G02": {
+      "task": "R02",
+      "status": "pass",
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "pass",
+        "structural_contract": "pass",
+        "metadata": "pass",
+        "required_identity": "pass",
+        "behavioral": "pass"
+      },
+      "candidate_sha256": "d2adf691d4dd7c111b66e3c8bef51b0112ea1503a46d02eab546cc0e72848c8b",
+      "historical_score": "history/slots/R02-G02/score/summary.json",
+      "verification_score": "verification/candidates/20261212T132432.269884Z/R02-G02/20261212T132448.750697Z/summary.json"
+    },
+    "R03-G02": {
+      "task": "R03",
+      "status": "completion_unknown_after_interruption",
+      "outcomes": null
+    },
+    "R04-G02": {
+      "task": "R04",
+      "status": "pass",
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "pass",
+        "structural_contract": "pass",
+        "metadata": "pass",
+        "required_identity": "pass",
+        "behavioral": "pass"
+      },
+      "candidate_sha256": "bc7c5e0d75b0402cc84a64e42fd64b95064375f270160a833d73548b7fbc24eb",
+      "historical_score": "history/slots/R04-G02/score/summary.json",
+      "verification_score": "verification/candidates/20261212T132432.269884Z/R04-G02/20261212T132451.352236Z/summary.json"
+    },
+    "R05-G02": {
+      "task": "R05",
+      "status": "pass",
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "pass",
+        "structural_contract": "pass",
+        "metadata": "pass",
+        "required_identity": "pass",
+        "behavioral": "pass"
+      },
+      "candidate_sha256": "edb2e2ae414a1b225fb32f4d6ad73ebf7800e6c750c8755412afd7fb392c8bad",
+      "historical_score": "history/slots/R05-G02/score/summary.json",
+      "verification_score": "verification/candidates/20261212T132432.269884Z/R05-G02/20261212T132453.690636Z/summary.json"
+    },
+    "R06-G02": {
+      "task": "R06",
+      "status": "pass",
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "pass",
+        "structural_contract": "pass",
+        "metadata": "pass",
+        "required_identity": "pass",
+        "behavioral": "pass"
+      },
+      "candidate_sha256": "05083af9b762a13a710d71f35031df5e2db07474715ed01faedca98a04c5c69b",
+      "historical_score": "history/slots/R06-G02/score/summary.json",
+      "verification_score": "verification/candidates/20261212T132432.269884Z/R06-G02/20261212T132455.974763Z/summary.json"
+    },
+    "R01-G03": {
+      "task": "R01",
+      "status": "pass",
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "pass",
+        "structural_contract": "pass",
+        "metadata": "pass",
+        "required_identity": "pass",
+        "behavioral": "pass"
+      },
+      "candidate_sha256": "0df336805bcf47a7ee4b316800590ce4525eb8ebab1a168f1ecb75a067946fd8",
+      "historical_score": "history/slots/R01-G03/score/summary.json",
+      "verification_score": "verification/candidates/20261212T132432.269884Z/R01-G03/20261212T132458.312083Z/summary.json"
+    },
+    "R02-G03": {
+      "task": "R02",
+      "status": "pass",
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "pass",
+        "structural_contract": "pass",
+        "metadata": "pass",
+        "required_identity": "pass",
+        "behavioral": "pass"
+      },
+      "candidate_sha256": "d2adf691d4dd7c111b66e3c8bef51b0112ea1503a46d02eab546cc0e72848c8b",
+      "historical_score": "history/slots/R02-G03/score/summary.json",
+      "verification_score": "verification/candidates/20261212T132432.269884Z/R02-G03/20261212T132500.822734Z/summary.json"
+    },
+    "R03-G03": {
+      "task": "R03",
+      "status": "pass",
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "pass",
+        "structural_contract": "pass",
+        "metadata": "pass",
+        "required_identity": "pass",
+        "behavioral": "pass"
+      },
+      "candidate_sha256": "ffe00dbe7209902a42e5f90e9e99d5f5818dc77fe66f2b2d69156b6403a7b6f0",
+      "historical_score": "history/slots/R03-G03/score/summary.json",
+      "verification_score": "verification/candidates/20261212T132432.269884Z/R03-G03/20261212T132502.873476Z/summary.json"
+    },
+    "R04-G03": {
+      "task": "R04",
+      "status": "pass",
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "pass",
+        "structural_contract": "pass",
+        "metadata": "pass",
+        "required_identity": "pass",
+        "behavioral": "pass"
+      },
+      "candidate_sha256": "428fe23611fb3e477d7cfa97dbce46f283c7be4aebd223bebdae3f4fe0919646",
+      "historical_score": "history/slots/R04-G03/score/summary.json",
+      "verification_score": "verification/candidates/20261212T132432.269884Z/R04-G03/20261212T132505.407636Z/summary.json"
+    },
+    "R05-G03": {
+      "task": "R05",
+      "status": "pass",
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "pass",
+        "structural_contract": "pass",
+        "metadata": "pass",
+        "required_identity": "pass",
+        "behavioral": "pass"
+      },
+      "candidate_sha256": "f8391897a596c26bb8cabc7e08d5c31ccc96e432805899670f5779312b3d76a4",
+      "historical_score": "history/slots/R05-G03/score/summary.json",
+      "verification_score": "verification/candidates/20261212T132432.269884Z/R05-G03/20261212T132507.949461Z/summary.json"
+    },
+    "R06-G03": {
+      "task": "R06",
+      "status": "pass",
+      "outcomes": {
+        "response_format": "pass",
+        "syntax": "pass",
+        "structural_contract": "pass",
+        "metadata": "pass",
+        "required_identity": "pass",
+        "behavioral": "pass"
+      },
+      "candidate_sha256": "12b09b73769ae6dfb5ef83730f689d1028a8f20e7bc743a15ac456da44a197a9",
+      "historical_score": "history/slots/R06-G03/score/summary.json",
+      "verification_score": "verification/candidates/20261212T132432.269884Z/R06-G03/20261212T132510.249390Z/summary.json"
+    }
+  },
+  "dimensions": {
+    "response_format": {
+      "pass": 17
+    },
+    "syntax": {
+      "pass": 17
+    },
+    "structural_contract": {
+      "pass": 17
+    },
+    "metadata": {
+      "pass": 17
+    },
+    "required_identity": {
+      "pass": 17
+    },
+    "behavioral": {
+      "pass": 17
+    }
+  },
+  "candidate_discrepancies": [],
+  "tables_sha256": "2e4693c033e2e72d587957a044240a801077d11f1ccb5d1b8baa0e51d505ef08",
+  "tables_byte_identical": true
+}

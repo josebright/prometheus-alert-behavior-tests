@@ -1,6 +1,6 @@
 # Reproducing the Prometheus alert-rule pilot
 
-Use the review archive `alert-study.zip` in a new directory. It is a standalone snapshot for review. All original timestamps and slot identifiers refer to the November 2026 study. New scorer records get fresh run directories.
+The source-only Git checkout provides the replay programs. To run them on the saved cohort, use the complete review archive `alert-study.zip` in a new directory. The proposed archive is unpublished pending author review. It is a standalone snapshot for review. All original timestamps and slot identifiers refer to the November 2026 study. New scorer records get fresh run directories.
 
 ## Setup
 
