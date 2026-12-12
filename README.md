@@ -6,7 +6,7 @@ The proposed evidence package pairs 17 unchanged saved responses with their froz
 
 This repository is the source-only checkout. It includes the scorer, replay scripts and public verification records. Replaying the 17 saved responses also requires the complete evidence archive, held for author review as an unpublished release asset. The closed collection needs no further requests.
 
-[Replay instructions](REPRODUCING.md) · [Clean-checkout validation](release-review/VALIDATION_REPORT.md) · [Archive inventory](release-review/FILE_INVENTORY.tsv) · [Licence decisions](release-review/LICENSING_DECISIONS.md)
+[Replay instructions](REPRODUCING.md) · [Clean-checkout validation](release-review/VALIDATION_REPORT.md) · [Archive inventory](release-review/FILE_INVENTORY.tsv) · [Licence scope and attribution](LICENSE_SCOPE.md) · [Licence decisions](release-review/LICENSING_DECISIONS.md)
 
 ## Stage 1 fixture validation
 

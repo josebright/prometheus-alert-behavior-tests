@@ -1,10 +1,22 @@
 {
   "evidence_package": {
     "file": "alert-study.zip",
-    "sha256": "2f33abc85b911836908709dc9baf90caaf2fb4c6d85c0653e926108bd906e70f",
-    "bytes": 808336,
-    "before_replay_checked": 692,
-    "after_replay_checked": 693
+    "sha256": "9ab42d93feac3e8ce5c7e875b4b92cc6a95deeb4785f66735ae988d35fc80dba",
+    "bytes": 817029,
+    "entries": 696,
+    "internal_checksums_verified": 695,
+    "unchanged_prior_entries": 691,
+    "changed_prior_entries": [
+      "RELEASE-NOTES.md",
+      "SHA256SUMS"
+    ],
+    "new_entries": [
+      "LICENSES/CC-BY-4.0.txt",
+      "LICENSES/MIT.txt",
+      "LICENSE_SCOPE.md"
+    ],
+    "execution_relevant_changes": false,
+    "replay_paths_verified": true
   },
   "comparison_commit": "dc33f6338396d27fb7805ca0e4b900139061bee3",
   "prior_incomplete_rehearsal": {
@@ -634,5 +646,12 @@
   },
   "candidate_discrepancies": [],
   "tables_sha256": "2e4693c033e2e72d587957a044240a801077d11f1ccb5d1b8baa0e51d505ef08",
-  "tables_byte_identical": true
+  "tables_byte_identical": true,
+  "executed_evidence_package": {
+    "file": "alert-study.zip",
+    "sha256": "2f33abc85b911836908709dc9baf90caaf2fb4c6d85c0653e926108bd906e70f",
+    "bytes": 808336,
+    "before_replay_checked": 692,
+    "after_replay_checked": 693
+  }
 }

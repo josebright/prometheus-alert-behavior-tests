@@ -1,0 +1,18 @@
+# Licence scope
+
+Uchenna Bright Ugwumadu approved MIT for his original study code and Creative Commons Attribution 4.0 International (CC BY 4.0) for his authored research documentation and data. The same scope applies to the Git repository, the evidence ZIP, and copies embedded in historical snapshots. In a mixed file, apply the corresponding row to each contribution. [Author approval](https://github.com/josebright/prometheus-alert-behavior-tests/commit/b99cd183de9193fdf8853b1ffcc25bb50f68dbdb)
+
+| Files or category | Scope |
+|---|---|
+| Original study software in `scripts/**/*.py` and Python test programs in `tests/`, including scorer, collection, packaging and replay code | MIT. Copies of these programs in `history/` retain the same terms. Include the copyright and permission notice when redistributing the software. [MIT text](LICENSES/MIT.txt) |
+| Authored study plans, requirements, prompts, protocol and reproduction guides, reports, release notes and scope documentation | CC BY 4.0. Includes the author's text in `*.md`, `requirements/`, `collection/`, `prompts/` and the input portions of `requests/`. [CC BY 4.0 legal code](LICENSES/CC-BY-4.0.txt) |
+| Authored experimental fixtures and data | CC BY 4.0 for the researcher's reference rules and deliberate mutations in `rules/`, synthetic inputs and controls in `tests/` and `controls/`, expected results, slot mappings, scoring annotations, tables, manifests and authored compilations. This covers the author's contributions to `slots.json`, `PROVENANCE.json`, `history/` and `release-review/`. Individual facts and numerical measurements may be used to the extent applicable law permits. |
+| Generated rule text | The 17 `candidates/*.txt` files and copies of their text in response envelopes, analysis and scoring records are model-generated evidence. Neither author licence covers the generated text itself. The author makes no claim of exclusive copyright in it. |
+| Provider-originated fields and other third-party material | Provider identifiers, usage and service metadata, response-envelope fields and provider notices retain their applicable terms. Third-party quotations, tool-produced text, branding, upstream notices and licence texts retain their own terms. The author licences grant rights only in the author's contributions to mixed records. |
+| Runtime dependencies | Python, Docker, the Prometheus image, PyYAML and promql-parser are external dependencies. Version pins and dependency lists identify what to obtain. Upstream rights and notices continue to apply. |
+
+Suggested attribution for CC BY material: **Uchenna Bright Ugwumadu, Prometheus alert behavior tests, CC BY 4.0.** Link to the study and licence and indicate modifications when sharing adapted material. [Study repository](https://github.com/josebright/prometheus-alert-behavior-tests) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+The recorded review of the OpenAI Services Agreement supports sharing the saved outputs under its published terms. Section 4.1 addresses assignment of OpenAI's rights, if any, to the customer to the extent permitted by law. Section 4.4 addresses similar outputs. Embedded provider material and third-party rights remain outside the author's grants. [Services Agreement, section 4](https://openai.com/policies/services-agreement/)
+
+The included MIT notice uses the standard MIT text with the author and year supplied. The CC BY 4.0 file is the official English legal code. [OSI MIT text](https://opensource.org/license/mit) · [Creative Commons plain-text legal code](https://creativecommons.org/licenses/by/4.0/legalcode.txt)
